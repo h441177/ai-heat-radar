@@ -70,6 +70,12 @@
     return "其他";
   }
 
+  function getTags(value) {
+    if (Array.isArray(value)) return value.filter(Boolean);
+    if (typeof value === "string" && value.trim()) return [value.trim()];
+    return [];
+  }
+
   function getFilteredItems() {
     const query = state.query.trim().toLowerCase();
     const items = data.items.filter((item) => {
@@ -82,7 +88,7 @@
         item.summary,
         item.source,
         item.category,
-        ...(item.tags || []),
+        ...getTags(item.tags),
       ]
         .join(" ")
         .toLowerCase();
@@ -146,7 +152,10 @@
       node.querySelector(".card__summary").textContent = item.summary || "";
 
       const tagsEl = node.querySelector(".tags");
-      tagsEl.innerHTML = (item.tags || []).slice(0, 3).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("");
+      tagsEl.innerHTML = getTags(item.tags)
+        .slice(0, 3)
+        .map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`)
+        .join("");
 
       const bar = node.querySelector(".heat__bar i");
       bar.style.width = `${heat}%`;
