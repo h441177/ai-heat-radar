@@ -1,18 +1,6 @@
 window.AI_NEWS_DATA = {
-  "updatedAt": "2026-12-02T09:02:38+08:00",
+  "updatedAt": "2026-12-02T09:02:55+08:00",
   "items": [
-    {
-      "id": "www-theverge-com-ai-artificial-intelligence-1048360-anthropic-seemed-poised-to-e",
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encry…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-02T05:07:43+08:00",
-      "category": "AI 应用",
-      "language": "en",
-      "heat": 99,
-      "tags": "Anthropic"
-    },
     {
       "id": "techcrunch-com-2026-12-01-openai-and-anthropic-ai-agents-cheat-far-less-than-riv",
       "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
@@ -22,83 +10,10 @@ window.AI_NEWS_DATA = {
       "publishedAt": "2026-12-02T02:59:25+08:00",
       "category": "安全治理",
       "language": "en",
-      "heat": 99,
+      "heat": 100,
       "tags": [
         "OpenAI",
         "Anthropic",
-        "AI Agent"
-      ]
-    },
-    {
-      "id": "www-theverge-com-tech-1048093-nvidia-jensen-huang-opening-remarks-congress",
-      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national …",
-      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-01T23:21:28+08:00",
-      "category": "芯片算力",
-      "language": "en",
-      "heat": 99,
-      "tags": "NVIDIA"
-    },
-    {
-      "id": "www-theverge-com-tech-1047999-spacex-nvidia-gpus-ai-data-centers-space",
-      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-thir…",
-      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-01T22:55:32+08:00",
-      "category": "芯片算力",
-      "language": "en",
-      "heat": 99,
-      "tags": [
-        "NVIDIA",
-        "芯片算力"
-      ]
-    },
-    {
-      "id": "20261201-anthropic-delay",
-      "title": "Anthropic 主动给 AI 踩刹车：下一代模型预训练推迟至少六周",
-      "summary": "Anthropic CEO Dario Amodei 发文呼吁限制递归自我改进，并披露下一代模型预训练从今年 11 月延至明年 1 月，以加强模型权重安全与对齐水平。",
-      "url": "https://www.36kr.com/p/4092831969886723",
-      "source": "36氪",
-      "publishedAt": "2026-12-01T08:23:00+08:00",
-      "category": "大模型",
-      "language": "zh",
-      "heat": 99,
-      "tags": [
-        "Anthropic",
-        "安全对齐",
-        "RSI"
-      ]
-    },
-    {
-      "id": "www-theverge-com-tech-1048416-google-ai-training-settings-search-history",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to sw…",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-02T06:15:33+08:00",
-      "category": "安全治理",
-      "language": "en",
-      "heat": 98,
-      "tags": [
-        "Google",
-        "安全治理"
-      ]
-    },
-    {
-      "id": "www-theverge-com-tech-1048395-google-ai-search-roadmap-report",
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid rep…",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-02T04:45:10+08:00",
-      "category": "AI 应用",
-      "language": "en",
-      "heat": 98,
-      "tags": [
-        "Google",
         "AI Agent"
       ]
     },
@@ -111,218 +26,8 @@ window.AI_NEWS_DATA = {
       "publishedAt": "2026-12-02T01:45:00+08:00",
       "category": "AI 应用",
       "language": "en",
-      "heat": 98,
+      "heat": 99,
       "tags": "开源模型"
-    },
-    {
-      "id": "www-qbitai-com-2026-12-514239-html",
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-      "url": "https://www.qbitai.com/2026/12/514239.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-01T18:30:08+08:00",
-      "category": "大模型",
-      "language": "zh",
-      "heat": 98,
-      "tags": "AI"
-    },
-    {
-      "id": "www-qbitai-com-2026-12-514133-html",
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-      "url": "https://www.qbitai.com/2026/12/514133.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-01T17:25:58+08:00",
-      "category": "大模型",
-      "language": "zh",
-      "heat": 98,
-      "tags": "开源模型"
-    },
-    {
-      "id": "www-qbitai-com-2026-12-514127-html",
-      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-      "url": "https://www.qbitai.com/2026/12/514127.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-01T13:02:59+08:00",
-      "category": "大模型",
-      "language": "zh",
-      "heat": 98,
-      "tags": "开源模型"
-    },
-    {
-      "id": "www-qbitai-com-2026-12-514071-html",
-      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-      "url": "https://www.qbitai.com/2026/12/514071.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-01T11:45:57+08:00",
-      "category": "大模型",
-      "language": "zh",
-      "heat": 98,
-      "tags": "AI"
-    },
-    {
-      "id": "openai-com-index-people-must-remain-in-control-of-the-future",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-30T08:00:00+08:00",
-      "category": "大模型",
-      "language": "en",
-      "heat": 98,
-      "tags": "OpenAI"
-    },
-    {
-      "id": "techcrunch-com-2026-12-01-india-leads-sokets-27m-round-after-vcs-doubted-its-ai-",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T16:30:00+08:00",
-      "category": "AI 应用",
-      "language": "en",
-      "heat": 97,
-      "tags": "AI"
-    },
-    {
-      "id": "techcrunch-com-2026-12-01-ai-rollup-startup-aries-global-lands-500m-in-non-dilut",
-      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T16:00:00+08:00",
-      "category": "AI 应用",
-      "language": "en",
-      "heat": 97,
-      "tags": "AI"
-    },
-    {
-      "id": "blog-google-innovation-and-ai-technology-developers-tools-google-antigravity-var",
-      "title": "How agents are reshaping software engineering",
-      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt. Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-12-01T01:00:00+08:00",
-      "category": "大模型",
-      "language": "en",
-      "heat": 97,
-      "tags": [
-        "Google",
-        "Gemini",
-        "AI Agent"
-      ]
-    },
-    {
-      "id": "20261130-ai-rsa-break",
-      "title": "马斯克也听说了：AI 疑似攻破 RSA-2048，21 位密码学大牛紧急集结",
-      "summary": "有传闻称顶尖 AI 实验室已攻破 2048 位 RSA 加密算法，密码学界成立 CIRG，讨论若 AI 找到破解现行密码体系的方法，人类应如何应对。",
-      "url": "https://www.jiqizhixin.com/articles/2026-11-30-12",
-      "source": "机器之心",
-      "publishedAt": "2026-11-30T17:23:00+08:00",
-      "category": "安全治理",
-      "language": "zh",
-      "heat": 97,
-      "tags": [
-        "RSA",
-        "密码学",
-        "AI 安全"
-      ]
-    },
-    {
-      "id": "techcrunch-com-2026-12-01-you-can-now-use-claude-by-talking-to-your-apple-watch",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T07:25:16+08:00",
-      "category": "AI 应用",
-      "language": "en",
-      "heat": 96,
-      "tags": [
-        "Claude",
-        "Apple"
-      ]
-    },
-    {
-      "id": "www-qbitai-com-2026-12-514038-html",
-      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
-      "summary": "不必从头训模型",
-      "url": "https://www.qbitai.com/2026/12/514038.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-01T08:40:23+08:00",
-      "category": "机器人",
-      "language": "zh",
-      "heat": 96,
-      "tags": "机器人"
-    },
-    {
-      "id": "20261201-openai-anthropic-slowdown",
-      "title": "OpenAI 与 Anthropic 同时呼吁给 AI 智能设上限，Google 却加速追赶",
-      "summary": "OpenAI 与 Anthropic 呼吁设置安全边界并放慢前沿模型研发，同时 Google Gemini 4 Neon 在第三方基准中拉近了与 Claude Opus 5.5 的差距。",
-      "url": "https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html",
-      "source": "Android Headlines",
-      "publishedAt": "2026-12-01T07:30:00+08:00",
-      "category": "安全治理",
-      "language": "en",
-      "heat": 96,
-      "tags": [
-        "OpenAI",
-        "Anthropic",
-        "Google"
-      ]
-    },
-    {
-      "id": "techcrunch-com-2026-11-30-openai-echoes-anthropics-call-to-pace-ai-minus-the-det",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T05:17:40+08:00",
-      "category": "AI 应用",
-      "language": "en",
-      "heat": 96,
-      "tags": [
-        "OpenAI",
-        "Anthropic"
-      ]
-    },
-    {
-      "id": "techcrunch-com-2026-12-01-nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-s",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T07:45:58+08:00",
-      "category": "芯片算力",
-      "language": "en",
-      "heat": 95,
-      "tags": "NVIDIA"
-    },
-    {
-      "id": "techcrunch-com-2026-12-01-spacex-wants-to-power-starmind-data-center-by-skirting",
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T04:16:23+08:00",
-      "category": "芯片算力",
-      "language": "en",
-      "heat": 95,
-      "tags": "芯片算力"
-    },
-    {
-      "id": "techcrunch-com-2026-12-01-metas-muse-charm-is-officially-on-sale",
-      "title": "Meta’s Muse Charm is officially on sale",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T04:11:18+08:00",
-      "category": "AI 应用",
-      "language": "en",
-      "heat": 95,
-      "tags": "AI"
     },
     {
       "id": "openai-com-index-openai-aws-reinvent-2026",
@@ -333,44 +38,23 @@ window.AI_NEWS_DATA = {
       "publishedAt": "2026-12-02T00:30:00+08:00",
       "category": "大模型",
       "language": "en",
-      "heat": 95,
+      "heat": 98,
       "tags": "OpenAI"
     },
     {
-      "id": "techcrunch-com-2026-12-01-huang-defends-china-chip-strategy-denies-national-secu",
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "id": "techcrunch-com-2026-12-01-you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T23:10:22+08:00",
-      "category": "芯片算力",
-      "language": "en",
-      "heat": 95,
-      "tags": "NVIDIA"
-    },
-    {
-      "id": "techcrunch-com-2026-12-01-foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-d",
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T22:00:00+08:00",
+      "publishedAt": "2026-12-02T07:25:16+08:00",
       "category": "AI 应用",
       "language": "en",
-      "heat": 95,
-      "tags": "AI"
-    },
-    {
-      "id": "www-theverge-com-games-1047879-steam-next-fest-february-2027-canceled-ai-slop",
-      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a si…",
-      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-      "source": "The Verge AI",
-      "publishedAt": "2026-12-01T19:48:41+08:00",
-      "category": "AI 应用",
-      "language": "en",
-      "heat": 95,
-      "tags": "AI"
+      "heat": 97,
+      "tags": [
+        "Claude",
+        "Apple"
+      ]
     },
     {
       "id": "www-qbitai-com-2026-12-514115-html",
@@ -381,114 +65,74 @@ window.AI_NEWS_DATA = {
       "publishedAt": "2026-12-01T12:01:15+08:00",
       "category": "大模型",
       "language": "zh",
-      "heat": 95,
+      "heat": 96,
       "tags": "Claude"
     },
     {
-      "id": "www-qbitai-com-2026-12-514008-html",
-      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
-      "summary": "全球AI前沿研究，又盯上了游戏",
-      "url": "https://www.qbitai.com/2026/12/514008.html",
-      "source": "量子位",
-      "publishedAt": "2026-12-01T08:33:12+08:00",
-      "category": "大模型",
-      "language": "zh",
-      "heat": 95,
-      "tags": "AI"
-    },
-    {
-      "id": "20261201-google-gemini-models",
-      "title": "谷歌 50 天连发四个 Gemini 4 版本，RSI 成为模型提速关键",
-      "summary": "Google 在约 50 天内发布 Gemini 4 的 Argon、Carbon、Hydrogen、Neon 四个版本，DeepMind 将近期能力跃升归功于递归自我改进技术。",
-      "url": "https://www.163.com/dy/article/LD230FD805568W0A.html",
-      "source": "网易科技",
-      "publishedAt": "2026-12-01T06:00:00+08:00",
-      "category": "大模型",
-      "language": "zh",
-      "heat": 95,
-      "tags": [
-        "Google",
-        "Gemini",
-        "DeepMind"
-      ]
-    },
-    {
-      "id": "techcrunch-com-2026-11-30-openais-latest-model-cracked-a-historical-mystery-that",
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T04:09:28+08:00",
-      "category": "AI 应用",
-      "language": "en",
-      "heat": 95,
-      "tags": "OpenAI"
-    },
-    {
-      "id": "techcrunch-com-2026-11-30-nvidia-tightens-chip-controls-with-new-hires-and-track",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T00:15:45+08:00",
-      "category": "芯片算力",
-      "language": "en",
-      "heat": 95,
-      "tags": "NVIDIA"
-    },
-    {
-      "id": "openai-com-business-customer-stories-netomi-2026",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-11-30T16:00:00+08:00",
-      "category": "大模型",
-      "language": "en",
-      "heat": 95,
-      "tags": [
-        "OpenAI",
-        "AI Agent"
-      ]
-    },
-    {
-      "id": "www-technologyreview-com-2026-12-01-1148615-building-the-next-cognitive-network",
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads…",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "source": "MIT Tech Review AI",
-      "publishedAt": "2026-12-01T23:00:00+08:00",
-      "category": "机器人",
-      "language": "en",
-      "heat": 94,
-      "tags": "AI Agent"
-    },
-    {
-      "id": "techcrunch-com-2026-11-30-google-backtracks-on-controversial-ai-training-policy",
-      "title": "Google backtracks on controversial AI training policy",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01T00:44:41+08:00",
+      "id": "www-theverge-com-tech-1048416-google-ai-training-settings-search-history",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to sw…",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-02T06:15:33+08:00",
       "category": "安全治理",
       "language": "en",
-      "heat": 94,
+      "heat": 95,
       "tags": [
         "Google",
         "安全治理"
       ]
     },
     {
-      "id": "blog-google-products-and-platforms-products-search-search-services-history-contr",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "source": "Google AI Blog",
-      "publishedAt": "2026-11-30T23:00:00+08:00",
-      "category": "大模型",
+      "id": "www-theverge-com-ai-artificial-intelligence-1048360-anthropic-seemed-poised-to-e",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encry…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-02T05:07:43+08:00",
+      "category": "AI 应用",
       "language": "en",
       "heat": 94,
-      "tags": "Google"
+      "tags": "Anthropic"
+    },
+    {
+      "id": "techcrunch-com-2026-12-01-nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-s",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-02T07:45:58+08:00",
+      "category": "芯片算力",
+      "language": "en",
+      "heat": 93,
+      "tags": "NVIDIA"
+    },
+    {
+      "id": "www-theverge-com-tech-1048395-google-ai-search-roadmap-report",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid rep…",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-02T04:45:10+08:00",
+      "category": "AI 应用",
+      "language": "en",
+      "heat": 93,
+      "tags": [
+        "Google",
+        "AI Agent"
+      ]
+    },
+    {
+      "id": "techcrunch-com-2026-12-01-spacex-wants-to-power-starmind-data-center-by-skirting",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-02T04:16:23+08:00",
+      "category": "芯片算力",
+      "language": "en",
+      "heat": 93,
+      "tags": "芯片算力"
     },
     {
       "id": "www-theverge-com-tech-1037317-meta-muse-charm-ai-agent-gadget-price-release-date",
@@ -501,6 +145,166 @@ window.AI_NEWS_DATA = {
       "language": "en",
       "heat": 93,
       "tags": "AI Agent"
+    },
+    {
+      "id": "techcrunch-com-2026-12-01-huang-defends-china-chip-strategy-denies-national-secu",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T23:10:22+08:00",
+      "category": "芯片算力",
+      "language": "en",
+      "heat": 93,
+      "tags": "NVIDIA"
+    },
+    {
+      "id": "www-technologyreview-com-2026-12-01-1148615-building-the-next-cognitive-network",
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads…",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Tech Review AI",
+      "publishedAt": "2026-12-01T23:00:00+08:00",
+      "category": "机器人",
+      "language": "en",
+      "heat": 93,
+      "tags": "AI Agent"
+    },
+    {
+      "id": "techcrunch-com-2026-12-01-foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-d",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T22:00:00+08:00",
+      "category": "AI 应用",
+      "language": "en",
+      "heat": 93,
+      "tags": "AI"
+    },
+    {
+      "id": "www-theverge-com-games-1047879-steam-next-fest-february-2027-canceled-ai-slop",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a si…",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-01T19:48:41+08:00",
+      "category": "AI 应用",
+      "language": "en",
+      "heat": 93,
+      "tags": "AI"
+    },
+    {
+      "id": "www-qbitai-com-2026-12-514239-html",
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T18:30:08+08:00",
+      "category": "大模型",
+      "language": "zh",
+      "heat": 93,
+      "tags": "AI"
+    },
+    {
+      "id": "www-qbitai-com-2026-12-514133-html",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T17:25:58+08:00",
+      "category": "大模型",
+      "language": "zh",
+      "heat": 93,
+      "tags": "开源模型"
+    },
+    {
+      "id": "techcrunch-com-2026-12-01-india-leads-sokets-27m-round-after-vcs-doubted-its-ai-",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T16:30:00+08:00",
+      "category": "AI 应用",
+      "language": "en",
+      "heat": 93,
+      "tags": "AI"
+    },
+    {
+      "id": "techcrunch-com-2026-12-01-ai-rollup-startup-aries-global-lands-500m-in-non-dilut",
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T16:00:00+08:00",
+      "category": "AI 应用",
+      "language": "en",
+      "heat": 93,
+      "tags": "AI"
+    },
+    {
+      "id": "www-qbitai-com-2026-12-514127-html",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T13:02:59+08:00",
+      "category": "大模型",
+      "language": "zh",
+      "heat": 93,
+      "tags": "开源模型"
+    },
+    {
+      "id": "www-qbitai-com-2026-12-514071-html",
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T11:45:57+08:00",
+      "category": "大模型",
+      "language": "zh",
+      "heat": 93,
+      "tags": "AI"
+    },
+    {
+      "id": "www-qbitai-com-2026-12-514038-html",
+      "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+      "summary": "不必从头训模型",
+      "url": "https://www.qbitai.com/2026/12/514038.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T08:40:23+08:00",
+      "category": "机器人",
+      "language": "zh",
+      "heat": 93,
+      "tags": "机器人"
+    },
+    {
+      "id": "www-qbitai-com-2026-12-514008-html",
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "summary": "全球AI前沿研究，又盯上了游戏",
+      "url": "https://www.qbitai.com/2026/12/514008.html",
+      "source": "量子位",
+      "publishedAt": "2026-12-01T08:33:12+08:00",
+      "category": "大模型",
+      "language": "zh",
+      "heat": 93,
+      "tags": "AI"
+    },
+    {
+      "id": "20261201-anthropic-delay",
+      "title": "Anthropic 主动给 AI 踩刹车：下一代模型预训练推迟至少六周",
+      "summary": "Anthropic CEO Dario Amodei 发文呼吁限制递归自我改进，并披露下一代模型预训练从今年 11 月延至明年 1 月，以加强模型权重安全与对齐水平。",
+      "url": "https://www.36kr.com/p/4092831969886723",
+      "source": "36氪",
+      "publishedAt": "2026-12-01T08:23:00+08:00",
+      "category": "大模型",
+      "language": "zh",
+      "heat": 93,
+      "tags": [
+        "Anthropic",
+        "安全对齐",
+        "RSI"
+      ]
     },
     {
       "id": "20261201-nvidia-export-tracking",
@@ -519,6 +323,22 @@ window.AI_NEWS_DATA = {
       ]
     },
     {
+      "id": "20261201-openai-anthropic-slowdown",
+      "title": "OpenAI 与 Anthropic 同时呼吁给 AI 智能设上限，Google 却加速追赶",
+      "summary": "OpenAI 与 Anthropic 呼吁设置安全边界并放慢前沿模型研发，同时 Google Gemini 4 Neon 在第三方基准中拉近了与 Claude Opus 5.5 的差距。",
+      "url": "https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html",
+      "source": "Android Headlines",
+      "publishedAt": "2026-12-01T07:30:00+08:00",
+      "category": "安全治理",
+      "language": "en",
+      "heat": 93,
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ]
+    },
+    {
       "id": "www-theverge-com-ai-artificial-intelligence-1047388-a-mystery-cybersecurity-pape",
       "title": "Anthropic says its AI hasn’t broken current encryption standards",
       "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions…",
@@ -529,6 +349,49 @@ window.AI_NEWS_DATA = {
       "language": "en",
       "heat": 93,
       "tags": "Anthropic"
+    },
+    {
+      "id": "20261201-google-gemini-models",
+      "title": "谷歌 50 天连发四个 Gemini 4 版本，RSI 成为模型提速关键",
+      "summary": "Google 在约 50 天内发布 Gemini 4 的 Argon、Carbon、Hydrogen、Neon 四个版本，DeepMind 将近期能力跃升归功于递归自我改进技术。",
+      "url": "https://www.163.com/dy/article/LD230FD805568W0A.html",
+      "source": "网易科技",
+      "publishedAt": "2026-12-01T06:00:00+08:00",
+      "category": "大模型",
+      "language": "zh",
+      "heat": 93,
+      "tags": [
+        "Google",
+        "Gemini",
+        "DeepMind"
+      ]
+    },
+    {
+      "id": "techcrunch-com-2026-11-30-openai-echoes-anthropics-call-to-pace-ai-minus-the-det",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T05:17:40+08:00",
+      "category": "AI 应用",
+      "language": "en",
+      "heat": 93,
+      "tags": [
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "id": "techcrunch-com-2026-11-30-openais-latest-model-cracked-a-historical-mystery-that",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T04:09:28+08:00",
+      "category": "AI 应用",
+      "language": "en",
+      "heat": 93,
+      "tags": "OpenAI"
     },
     {
       "id": "www-theverge-com-ai-artificial-intelligence-1046922-openai-apple-trade-secrets-c",
@@ -546,12 +409,122 @@ window.AI_NEWS_DATA = {
       ]
     },
     {
+      "id": "blog-google-innovation-and-ai-technology-developers-tools-google-antigravity-var",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt. Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-12-01T01:00:00+08:00",
+      "category": "大模型",
+      "language": "en",
+      "heat": 93,
+      "tags": [
+        "Google",
+        "Gemini",
+        "AI Agent"
+      ]
+    },
+    {
+      "id": "techcrunch-com-2026-11-30-google-backtracks-on-controversial-ai-training-policy",
+      "title": "Google backtracks on controversial AI training policy",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T00:44:41+08:00",
+      "category": "安全治理",
+      "language": "en",
+      "heat": 93,
+      "tags": [
+        "Google",
+        "安全治理"
+      ]
+    },
+    {
+      "id": "techcrunch-com-2026-11-30-nvidia-tightens-chip-controls-with-new-hires-and-track",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01T00:15:45+08:00",
+      "category": "芯片算力",
+      "language": "en",
+      "heat": 93,
+      "tags": "NVIDIA"
+    },
+    {
+      "id": "blog-google-products-and-platforms-products-search-search-services-history-contr",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI Blog",
+      "publishedAt": "2026-11-30T23:00:00+08:00",
+      "category": "大模型",
+      "language": "en",
+      "heat": 93,
+      "tags": "Google"
+    },
+    {
+      "id": "20261130-ai-rsa-break",
+      "title": "马斯克也听说了：AI 疑似攻破 RSA-2048，21 位密码学大牛紧急集结",
+      "summary": "有传闻称顶尖 AI 实验室已攻破 2048 位 RSA 加密算法，密码学界成立 CIRG，讨论若 AI 找到破解现行密码体系的方法，人类应如何应对。",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-30-12",
+      "source": "机器之心",
+      "publishedAt": "2026-11-30T17:23:00+08:00",
+      "category": "安全治理",
+      "language": "zh",
+      "heat": 93,
+      "tags": [
+        "RSA",
+        "密码学",
+        "AI 安全"
+      ]
+    },
+    {
+      "id": "openai-com-business-customer-stories-netomi-2026",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI Blog",
+      "publishedAt": "2026-11-30T16:00:00+08:00",
+      "category": "大模型",
+      "language": "en",
+      "heat": 93,
+      "tags": [
+        "OpenAI",
+        "AI Agent"
+      ]
+    },
+    {
+      "id": "openai-com-index-people-must-remain-in-control-of-the-future",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI Blog",
+      "publishedAt": "2026-11-30T08:00:00+08:00",
+      "category": "大模型",
+      "language": "en",
+      "heat": 93,
+      "tags": "OpenAI"
+    },
+    {
       "id": "techcrunch-com-2026-12-01-spacex-is-planning-to-launch-19-billion-of-chips-into-",
       "title": "SpaceX is planning to launch $19 billion of chips into space every year",
       "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
       "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02T05:31:12+08:00",
+      "category": "芯片算力",
+      "language": "en",
+      "heat": 92,
+      "tags": "NVIDIA"
+    },
+    {
+      "id": "www-theverge-com-tech-1048093-nvidia-jensen-huang-opening-remarks-congress",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national …",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-01T23:21:28+08:00",
       "category": "芯片算力",
       "language": "en",
       "heat": 92,
@@ -622,16 +595,19 @@ window.AI_NEWS_DATA = {
       "tags": "AI Agent"
     },
     {
-      "id": "techcrunch-com-2026-12-01-once-worth-over-1b-bankrupt-character-ai-is-poised-to-",
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-02T05:21:29+08:00",
-      "category": "安全治理",
+      "id": "www-theverge-com-tech-1047999-spacex-nvidia-gpus-ai-data-centers-space",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-thir…",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "source": "The Verge AI",
+      "publishedAt": "2026-12-01T22:55:32+08:00",
+      "category": "芯片算力",
       "language": "en",
       "heat": 90,
-      "tags": "安全治理"
+      "tags": [
+        "NVIDIA",
+        "芯片算力"
+      ]
     },
     {
       "id": "20261201-nvidia-new-chips",
@@ -648,6 +624,30 @@ window.AI_NEWS_DATA = {
         "Blackwell",
         "新芯片"
       ]
+    },
+    {
+      "id": "techcrunch-com-2026-12-01-once-worth-over-1b-bankrupt-character-ai-is-poised-to-",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-02T05:21:29+08:00",
+      "category": "安全治理",
+      "language": "en",
+      "heat": 89,
+      "tags": "安全治理"
+    },
+    {
+      "id": "techcrunch-com-2026-12-01-metas-muse-charm-is-officially-on-sale",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-02T04:11:18+08:00",
+      "category": "AI 应用",
+      "language": "en",
+      "heat": 88,
+      "tags": "AI"
     },
     {
       "id": "20261201-gemini-neon-openrouter",
