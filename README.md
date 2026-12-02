@@ -1,6 +1,6 @@
 # AI 热度雷达
 
-一个手机端优先的 AI 热点新闻聚合页面，数据由定时任务在每天早上 9:00 自动采集并更新。
+一个手机端优先的 AI 热点新闻聚合页面，英文新闻标题和摘要会翻译为中文。
 
 ## 本地预览
 
@@ -47,6 +47,14 @@ python scripts/update_news.py incoming.json
 ```
 
 脚本会按 URL 或 ID 去重、按热度排序，并限制条目数量。
+
+## 中文翻译
+
+英文新闻的中文标题和摘要保存在 `scripts/zh_translations.json`，按新闻 ID 匹配后更新数据：
+
+```powershell
+python scripts/apply_translations.py
+```
 
 ## 部署
 
