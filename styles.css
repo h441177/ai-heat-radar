@@ -413,7 +413,29 @@ h1 {
   margin: 2px 0;
 }
 
-@media (max-width: 560px) {
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+}
+
+.page,
+.content,
+.controls,
+.card,
+.toolbar,
+.news-list {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.card__title,
+.card__summary {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+@media (max-width: 820px) {
   .hero {
     padding: 26px 16px 30px;
     border-radius: 0 0 24px 24px;
